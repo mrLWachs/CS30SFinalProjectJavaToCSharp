@@ -14,7 +14,7 @@ namespace FinalProjectJavaToCSharp
 {
     /// <summary>
     /// This is the first "screen" (or form/frame) for a sample 
-    /// C# (using Visual Studio) final project.
+    /// C# (using Visual Studio) final project. 
     /// </summary>
     public partial class Form1 : Form
     {
